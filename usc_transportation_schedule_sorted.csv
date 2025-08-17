@@ -1,0 +1,152 @@
+Route,Time,Destination/Direction,Day_Type,Time_24hr
+C Route,10:00 AM,C Route,Weekday,10:00 AM
+C Route,10:30 AM,C Route,Weekday,10:30 AM
+C Route,11:00 AM,C Route,Weekday,11:00 AM
+C Route,11:30 AM,C Route,Weekday,11:30 AM
+C Route,6:30 AM,C Route,Weekday,6:30 AM
+C Route,7:00 AM,C Route,Weekday,7:00 AM
+C Route,7:30 AM,C Route,Weekday,7:30 AM
+C Route,7:30 AM,C Route,Weekday,7:30 AM
+C Route,8:00 AM,C Route,Weekday,8:00 AM
+C Route,8:30 AM,C Route,Weekday,8:30 AM
+C Route,9:00 AM,C Route,Weekday,9:00 AM
+C Route,9:30 AM,C Route,Weekday,9:30 AM
+Intercampus (ICS) UPC-Union Station-HSC,10:00 AM,UPC-Union Station-HSC,Weekday,10:00 AM
+Intercampus (ICS) UPC-Union Station-HSC,10:30 AM,UPC-Union Station-HSC,Weekday,10:30 AM
+Intercampus (ICS) UPC-Union Station-HSC,11:00 AM,UPC-Union Station-HSC,Weekday,11:00 AM
+Intercampus (ICS) UPC-Union Station-HSC,11:30 AM,UPC-Union Station-HSC,Weekday,11:30 AM
+Intercampus (ICS) UPC-Union Station-HSC,12:00 PM,UPC-Union Station-HSC,Weekday,12:00 PM
+Intercampus (ICS) UPC-Union Station-HSC,12:30 PM,UPC-Union Station-HSC,Weekday,12:30 PM
+Intercampus (ICS) UPC-Union Station-HSC,1:00 PM,UPC-Union Station-HSC,Weekday,1:00 PM
+Intercampus (ICS) UPC-Union Station-HSC,1:30 PM,UPC-Union Station-HSC,Weekday,1:30 PM
+Intercampus (ICS) UPC-Union Station-HSC,2:00 PM,UPC-Union Station-HSC,Weekday,2:00 PM
+Intercampus (ICS) UPC-Union Station-HSC,2:20 PM,UPC-Union Station-HSC,Weekday,2:20 PM
+Intercampus (ICS) UPC-Union Station-HSC,2:30 PM,UPC-Union Station-HSC,Weekday,2:30 PM
+Intercampus (ICS) UPC-Union Station-HSC,2:50 PM,UPC-Union Station-HSC,Weekday,2:50 PM
+Intercampus (ICS) UPC-Union Station-HSC,3:05 PM,UPC-Union Station-HSC,Weekday,3:05 PM
+Intercampus (ICS) UPC-Union Station-HSC,3:45 PM,UPC-Union Station-HSC,Weekday,3:45 PM
+Intercampus (ICS) UPC-Union Station-HSC,4:20 PM,UPC-Union Station-HSC,Weekday,4:20 PM
+Intercampus (ICS) UPC-Union Station-HSC,4:45 PM,UPC-Union Station-HSC,Weekday,4:45 PM
+Intercampus (ICS) UPC-Union Station-HSC,5:10 PM,UPC-Union Station-HSC,Weekday,5:10 PM
+Intercampus (ICS) UPC-Union Station-HSC,6:05 PM,UPC-Union Station-HSC,Weekday,6:05 PM
+Intercampus (ICS) UPC-Union Station-HSC,6:50 PM,UPC-Union Station-HSC,Weekday,6:50 PM
+Intercampus (ICS) UPC-Union Station-HSC,7:00 AM,UPC-Union Station-HSC,Weekday,7:00 AM
+Intercampus (ICS) UPC-Union Station-HSC,7:35 PM,UPC-Union Station-HSC,Weekday,7:35 PM
+Intercampus (ICS) UPC-Union Station-HSC,7:40 AM,UPC-Union Station-HSC,Weekday,7:40 AM
+Intercampus (ICS) UPC-Union Station-HSC,8:00 PM,UPC-Union Station-HSC,Weekday,8:00 PM
+Intercampus (ICS) UPC-Union Station-HSC,8:20 AM,UPC-Union Station-HSC,Weekday,8:20 AM
+Intercampus (ICS) UPC-Union Station-HSC,8:40 PM,UPC-Union Station-HSC,Weekday,8:40 PM
+Intercampus (ICS) UPC-Union Station-HSC,9:00 AM,UPC-Union Station-HSC,Weekday,9:00 AM
+Intercampus (ICS) UPC-Union Station-HSC,9:20 PM,UPC-Union Station-HSC,Weekday,9:20 PM
+Intercampus (ICS) UPC-Union Station-HSC,9:30 AM,UPC-Union Station-HSC,Weekday,9:30 AM
+Marina Del Rey Shuttle,10:00 AM,UPC-ICT,Weekday,10:00 AM
+Marina Del Rey Shuttle,10:35 AM,ICT-ISI,Weekday,10:35 AM
+Marina Del Rey Shuttle,10:45 AM,ISI-UPC,Weekday,10:45 AM
+Marina Del Rey Shuttle,3:40 PM,UPC-ICT,Weekday,3:40 PM
+Marina Del Rey Shuttle,4:15 PM,ICT-ISI,Weekday,4:15 PM
+Marina Del Rey Shuttle,4:25 PM,ISI-UPC,Weekday,4:25 PM
+Marina Del Rey Shuttle,5:45 PM,UPC-ICT,Weekday,5:45 PM
+Marina Del Rey Shuttle,6:25 PM,ICT-ISI,Weekday,6:25 PM
+Marina Del Rey Shuttle,6:35 PM,ISI-UPC,Weekday,6:35 PM
+Marina Del Rey Shuttle,8:05 AM,UPC-ICT,Weekday,8:05 AM
+Marina Del Rey Shuttle,8:40 AM,ICT-ISI,Weekday,8:40 AM
+Marina Del Rey Shuttle,8:50 AM,ISI-UPC,Weekday,8:50 AM
+Parking Center,10:00 AM,Parking Center,Weekday,10:00 AM
+Parking Center,10:30 AM,Parking Center,Weekday,10:30 AM
+Parking Center,11:00 AM,Parking Center,Weekday,11:00 AM
+Parking Center,11:30 AM,Parking Center,Weekday,11:30 AM
+Parking Center,12:00 PM,Parking Center,Weekday,12:00 PM
+Parking Center,12:30 PM,Parking Center,Weekday,12:30 PM
+Parking Center,1:00 PM,Parking Center,Weekday,1:00 PM
+Parking Center,1:30 PM,Parking Center,Weekday,1:30 PM
+Parking Center,2:00 PM,Parking Center,Weekday,2:00 PM
+Parking Center,2:30 PM,Parking Center,Weekday,2:30 PM
+Parking Center,3:00 PM,Parking Center,Weekday,3:00 PM
+Parking Center,3:30 PM,Parking Center,Weekday,3:30 PM
+Parking Center,4:00 PM,Parking Center,Weekday,4:00 PM
+Parking Center,4:30 PM,Parking Center,Weekday,4:30 PM
+Parking Center,5:00 PM,Parking Center,Weekday,5:00 PM
+Parking Center,5:30 PM,Parking Center,Weekday,5:30 PM
+Parking Center,6:00 PM,Parking Center,Weekday,6:00 PM
+Parking Center,7:00 AM,Parking Center,Weekday,7:00 AM
+Parking Center,7:30 AM,Parking Center,Weekday,7:30 AM
+Parking Center,8:00 AM,Parking Center,Weekday,8:00 AM
+Parking Center,8:30 AM,Parking Center,Weekday,8:30 AM
+Parking Center,9:00 AM,Parking Center,Weekday,9:00 AM
+Parking Center,9:30 AM,Parking Center,Weekday,9:30 AM
+SC Tower (SCT) to UPC,10:15 AM,SCT-UPC,Weekday,10:15 AM
+SC Tower (SCT) to UPC,10:45 AM,SCT-UPC,Weekday,10:45 AM
+SC Tower (SCT) to UPC,11:15 AM,SCT-UPC,Weekday,11:15 AM
+SC Tower (SCT) to UPC,11:45 AM,SCT-UPC,Weekday,11:45 AM
+SC Tower (SCT) to UPC,12:15 PM,SCT-UPC,Weekday,12:15 PM
+SC Tower (SCT) to UPC,12:45 PM,SCT-UPC,Weekday,12:45 PM
+SC Tower (SCT) to UPC,1:15 PM,SCT-UPC,Weekday,1:15 PM
+SC Tower (SCT) to UPC,1:45 PM,SCT-UPC,Weekday,1:45 PM
+SC Tower (SCT) to UPC,2:15 PM,SCT-UPC,Weekday,2:15 PM
+SC Tower (SCT) to UPC,2:45 PM,SCT-UPC,Weekday,2:45 PM
+SC Tower (SCT) to UPC,3:15 PM,SCT-UPC,Weekday,3:15 PM
+SC Tower (SCT) to UPC,3:45 PM,SCT-UPC,Weekday,3:45 PM
+SC Tower (SCT) to UPC,4:15 PM,SCT-UPC,Weekday,4:15 PM
+SC Tower (SCT) to UPC,4:45 PM,SCT-UPC,Weekday,4:45 PM
+SC Tower (SCT) to UPC,5:15 PM,SCT-UPC,Weekday,5:15 PM
+SC Tower (SCT) to UPC,5:45 PM,SCT-UPC,Weekday,5:45 PM
+SC Tower (SCT) to UPC,8:15 AM,SCT-UPC,Weekday,8:15 AM
+SC Tower (SCT) to UPC,8:45 AM,SCT-UPC,Weekday,8:45 AM
+SC Tower (SCT) to UPC,9:15 AM,SCT-UPC,Weekday,9:15 AM
+SC Tower (SCT) to UPC,9:45 AM,SCT-UPC,Weekday,9:45 AM
+Union Station to HSC,6:13 AM,Union Station to HSC,Weekday,6:13 AM
+Union Station to HSC,6:35 AM,Union Station to HSC,Weekday,6:35 AM
+Union Station to HSC,6:43 AM,Union Station to HSC,Weekday,6:43 AM
+Union Station to HSC,6:58 AM,Union Station to HSC,Weekday,6:58 AM
+Union Station to HSC,7:09 AM,Union Station to HSC,Weekday,7:09 AM
+Union Station to HSC,7:18 AM,Union Station to HSC,Weekday,7:18 AM
+Union Station to HSC,7:28 AM,Union Station to HSC (ICS),Weekday,7:28 AM
+Union Station to HSC,7:40 AM,Union Station to HSC,Weekday,7:40 AM
+Union Station to HSC,7:52 AM,Union Station to HSC,Weekday,7:52 AM
+Union Station to HSC,7:57 AM,Union Station to HSC,Weekday,7:57 AM
+Union Station to HSC,8:05 AM,Union Station to HSC (ICS),Weekday,8:05 AM
+Union Station to HSC,8:13 AM,Union Station to HSC,Weekday,8:13 AM
+Union Station to UPC,6:12 AM,Union Station to UPC,Weekday,6:12 AM
+Union Station to UPC,6:33 AM,Union Station to UPC,Weekday,6:33 AM
+Union Station to UPC,6:48 AM,Union Station to UPC,Weekday,6:48 AM
+Union Station to UPC,7:03 AM,Union Station to UPC,Weekday,7:03 AM
+Union Station to UPC,7:12 AM,Union Station to UPC (ICS),Weekday,7:12 AM
+Union Station to UPC,7:24 AM,Union Station to UPC,Weekday,7:24 AM
+Union Station to UPC,7:32 AM,Union Station to UPC,Weekday,7:32 AM
+Union Station to UPC,7:41 AM,Union Station to UPC,Weekday,7:41 AM
+Union Station to UPC,7:58 AM,Union Station to UPC (ICS),Weekday,7:58 AM
+Union Station to UPC,8:15 AM,Union Station to UPC,Weekday,8:15 AM
+Union Station to UPC,8:26 AM,Union Station to UPC,Weekday,8:26 AM
+Union Station to UPC,8:31 AM,Union Station to UPC,Weekday,8:31 AM
+Union Station to UPC,8:35 AM,Union Station to UPC (ICS),Weekday,8:35 AM
+Union Station to UPC,8:42 AM,Union Station to UPC,Weekday,8:42 AM
+Union Station to UPC,8:54 AM,Union Station to UPC,Weekday,8:54 AM
+Union Station to UPC,9:12 AM,Union Station to UPC (ICS),Weekday,9:12 AM
+Union Station to UPC,9:26 AM,Union Station to UPC,Weekday,9:26 AM
+Union Station to UPC,9:33 AM,Union Station to UPC,Weekday,9:33 AM
+Union Station to UPC,9:40 AM,Union Station to UPC (ICS),Weekday,9:40 AM
+Union Station to UPC,9:48 AM,Union Station to UPC,Weekday,9:48 AM
+Weekend Intercampus Shuttle,8:30am,UPC-US,Weekend,08:30
+Weekend Intercampus Shuttle,8:45am,US-HSC,Weekend,08:45
+Weekend Intercampus Shuttle,9:05am,HSC-US,Weekend,09:05
+Weekend Intercampus Shuttle,9:15am,US-UPC,Weekend,09:15
+Weekend Intercampus Shuttle,9:55am,UPC-US,Weekend,09:55
+Weekend Intercampus Shuttle,10:10am,US-HSC,Weekend,10:10
+Weekend Intercampus Shuttle,10:30am,HSC-US,Weekend,10:30
+Weekend Intercampus Shuttle,10:40am,US-UPC,Weekend,10:40
+Weekend Intercampus Shuttle,12:20pm,UPC-US,Weekend,12:20
+Weekend Intercampus Shuttle,12:35pm,US-HSC,Weekend,12:35
+Weekend Intercampus Shuttle,12:55pm,HSC-US,Weekend,12:55
+Weekend Intercampus Shuttle,1:05pm,US-UPC,Weekend,13:05
+Weekend Intercampus Shuttle,1:25pm,UPC-US,Weekend,13:25
+Weekend Intercampus Shuttle,1:40pm,US-HSC,Weekend,13:40
+Weekend Intercampus Shuttle,2:00pm,HSC-US,Weekend,14:00
+Weekend Intercampus Shuttle,2:10pm,US-UPC,Weekend,14:10
+Weekend Intercampus Shuttle,2:50pm,UPC-US,Weekend,14:50
+Weekend Intercampus Shuttle,3:05pm,US-HSC,Weekend,15:05
+Weekend Intercampus Shuttle,3:25pm,HSC-US,Weekend,15:25
+Weekend Intercampus Shuttle,3:35pm,US-UPC,Weekend,15:35
+Weekend Intercampus Shuttle,3:55pm,UPC-US,Weekend,15:55
+Weekend Intercampus Shuttle,4:10pm,US-HSC,Weekend,16:10
+Weekend Intercampus Shuttle,4:30pm,HSC-US,Weekend,16:30
+Weekend Intercampus Shuttle,4:40pm,US-UPC,Weekend,16:40

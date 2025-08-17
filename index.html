@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USC Transportation Schedule Lookup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="header-title">USC Transportation Schedule Lookup</h1>
+                <div class="clock-display">
+                    <span id="current-time"></span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Filter Controls -->
+        <section class="filters-section">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label class="form-label" for="route-filter">Route</label>
+                    <select id="route-filter" class="form-control">
+                        <option value="">All Routes</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label class="form-label" for="day-type-filter">Day Type</label>
+                    <select id="day-type-filter" class="form-control">
+                        <option value="">All</option>
+                        <option value="Weekday">Weekday</option>
+                        <option value="Weekend">Weekend</option>
+                    </select>
+                </div>
+
+                <div class="filter-group search-group">
+                    <label class="form-label" for="search-input">Search Destination</label>
+                    <input type="text" id="search-input" class="form-control" placeholder="Enter destination...">
+                </div>
+
+                <div class="filter-group">
+                    <label class="form-label">&nbsp;</label>
+                    <button id="clear-filters" class="btn btn--secondary">Clear Filters</button>
+                </div>
+            </div>
+
+            <!-- Quick Filter Buttons -->
+            <div class="quick-filters">
+                <button class="btn btn--sm btn--outline quick-filter-btn" data-route="C Route">C Route</button>
+                <button class="btn btn--sm btn--outline quick-filter-btn" data-route="Intercampus (ICS) UPC-Union Station-HSC">Intercampus</button>
+                <button class="btn btn--sm btn--outline quick-filter-btn" data-route="Marina Del Rey Shuttle">Marina Del Rey</button>
+                <button class="btn btn--sm btn--outline quick-filter-btn" data-route="Weekend Intercampus Shuttle">Weekend Shuttle</button>
+            </div>
+
+            <!-- Sort Controls -->
+            <div class="sort-controls">
+                <label class="form-label" for="sort-select">Sort by:</label>
+                <select id="sort-select" class="form-control sort-select">
+                    <option value="time">Time</option>
+                    <option value="route">Route</option>
+                    <option value="destination">Destination</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="results-section">
+            <div class="results-header">
+                <h2>Schedule Results</h2>
+                <div class="results-count">
+                    <span id="results-count">0 results</span>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Route</th>
+                            <th>Destination</th>
+                            <th>Day Type</th>
+                        </tr>
+                    </thead>
+                    <tbody id="schedule-tbody">
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="no-results" class="no-results hidden">
+                <div class="no-results-content">
+                    <h3>No schedules found</h3>
+                    <p>Try adjusting your filters or search terms.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
